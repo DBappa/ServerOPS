@@ -6,6 +6,7 @@ Zero-install constraints: LogCorrelator runs on Python 3.8+ standard library onl
 
 ```bash
 python3 run.py run --start 10:15:00 --end 10:16:00 --date 2024-01-01
+python3 run.py run --start 10:15:00 --end 10:16:00 --date 2024-01-01 --dynamic-samples
 python3 run.py serve --port 8080
 python3 -m unittest discover -s tests
 ```
@@ -36,6 +37,8 @@ The deterministic layer performs no LLM calls, no randomness, and no external ne
 LogCorrelator ingests Appian, Pega, Mule, FluentD, and NodeMatrix logs from a time window, normalizes them into one schema, drops noise, preserves selected INFO context, correlates records with explainable weighted evidence, builds a cross-system incident timeline, computes missing evidence, and sends only a bounded evidence package to an RCA adapter.
 
 For a beginner-friendly walkthrough of what each file does and how the pieces connect, read `PROJECT_EXPLANATION.md`.
+
+Use `--dynamic-samples` when you want the demo sample logs to be regenerated before each run. This changes IDs, messages, and the generated incident evidence while keeping the deterministic correlation engine unchanged for the generated input.
 
 Audit artifacts are written to `out/run_<date>_<start>_<end>/`:
 

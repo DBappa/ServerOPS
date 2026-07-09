@@ -54,6 +54,13 @@
           <option value="http">http</option>
         </select>
       </div>
+      <div class="field">
+        <label for="dynamic_samples">Dynamic Samples</label>
+        <select id="dynamic_samples" name="dynamic_samples">
+          <option value="">off</option>
+          <option value="true">on</option>
+        </select>
+      </div>
       <button id="runButton" type="submit">Investigate</button>
     </form>
     <div id="results">
@@ -105,6 +112,7 @@
       button.textContent = 'Investigating';
       try {
         const payload = Object.fromEntries(new FormData(form).entries());
+        payload.dynamic_samples = payload.dynamic_samples === 'true';
         const response = await fetch('/api/investigate', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },

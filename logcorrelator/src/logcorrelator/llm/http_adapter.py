@@ -45,6 +45,7 @@ class HttpLLMAdapter(LLMAdapter):
                 "model": model,
                 "messages": [{"role": "user", "content": prompt}],
                 "temperature": 0,
+                "response_format": {"type": "json_object"},
             }
         else:
             body = {

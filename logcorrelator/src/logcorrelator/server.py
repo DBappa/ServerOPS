@@ -9,6 +9,7 @@ from typing import Any, Dict
 
 from .input_handler import parse_investigation_input
 from .orchestrator import run_pipeline
+from .sample_generator import generate_dynamic_samples
 
 
 class LogCorrelatorHandler(BaseHTTPRequestHandler):
@@ -47,6 +48,9 @@ class LogCorrelatorHandler(BaseHTTPRequestHandler):
     def _investigate(self, payload: Dict[str, Any]) -> Dict[str, Any]:
         pipeline_config = _read_json(self.repo_root / "config" / "pipeline.json")
         sources_config = _read_json(self.repo_root / "config" / "sources.json")
+        generated = None
+        if payload.get("dynamic_samples"):
+            generated = generate_dynamic_samples(self.repo_root, str(payload.get("date") or "2024-01-01"))
         investigation = parse_investigation_input(
             start=str(payload.get("start") or ""),
             end=str(payload.get("end") or ""),
@@ -62,7 +66,10 @@ class LogCorrelatorHandler(BaseHTTPRequestHandler):
             repo_root=self.repo_root,
             llm_mode=payload.get("llm") or "offline",
         )
-        return result.to_dict()
+        response = result.to_dict()
+        if generated:
+            response["generated_samples"] = generated
+        return response
 
     def _read_json_body(self) -> Dict[str, Any]:
         length = int(self.headers.get("Content-Length") or "0")

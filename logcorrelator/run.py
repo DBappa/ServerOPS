@@ -19,6 +19,7 @@ from logcorrelator.env_loader import load_env_file  # noqa: E402
 from logcorrelator.input_handler import parse_investigation_input  # noqa: E402
 from logcorrelator.orchestrator import run_pipeline  # noqa: E402
 from logcorrelator.report import render_console, render_html, render_markdown  # noqa: E402
+from logcorrelator.sample_generator import generate_dynamic_samples  # noqa: E402
 from logcorrelator.server import serve  # noqa: E402
 
 
@@ -38,6 +39,7 @@ def main() -> int:
     run_parser.add_argument("--sources", default="config/sources.json")
     run_parser.add_argument("--format", choices=["console", "md", "html"], default="console")
     run_parser.add_argument("--llm", choices=["offline", "http"], default=None)
+    run_parser.add_argument("--dynamic-samples", action="store_true", help="regenerate demo sample logs before running")
 
     serve_parser = subparsers.add_parser("serve", help="serve the offline UI")
     serve_parser.add_argument("--port", type=int, default=8080)
@@ -52,6 +54,12 @@ def main() -> int:
 
     pipeline_config = _read_json(REPO_ROOT / args.config)
     sources_config = _read_json(REPO_ROOT / args.sources)
+    if args.dynamic_samples:
+        generated = generate_dynamic_samples(REPO_ROOT, args.date or "2024-01-01")
+        print(
+            "Generated dynamic sample logs: corrId=%s caseId=%s processId=%s"
+            % (generated["correlation_id"], generated["case_id"], generated["process_id"])
+        )
     investigation = parse_investigation_input(
         start=args.start,
         end=args.end,

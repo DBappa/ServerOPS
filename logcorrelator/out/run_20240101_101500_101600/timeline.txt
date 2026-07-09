@@ -1,14 +1,14 @@
-10:15:00.114  APPIAN      ERROR     submitOrder failed after downstream error corrId=ABC-123 caseId=CASE-42 processId=PROC-900
-10:15:00.200  APPIAN      INFO      marked case for retry notification corrId=ABC-123 caseId=CASE-42 processId=PROC-900
+10:15:00.114  APPIAN      ERROR     submitOrder failed after downstream error for run 3B35F8E2 corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2
+10:15:00.200  APPIAN      INFO      marked dynamic case for retry notification corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2
 -> handoff to PEGA
-10:15:00.480  PEGA        ERROR     case routing exception after Appian handoff corrId=ABC-123 caseId=CASE-42 processId=PROC-900
-10:15:00.700  PEGA        INFO      handoff payload sent to Mule corrId=ABC-123 caseId=CASE-42 processId=PROC-900
+10:15:00.480  PEGA        ERROR     dynamic case routing exception after Appian handoff corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2
+10:15:00.700  PEGA        INFO      dynamic handoff payload sent to Mule corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2
 -> handoff to MULE
-10:15:00.900  MULE        CRITICAL  timeout calling payment API after 30000ms corrId=ABC-123 caseId=CASE-42 processId=PROC-900
-10:15:01.100  MULE        INFO      retry policy exhausted for payment provider corrId=ABC-123 caseId=CASE-42 processId=PROC-900
+10:15:00.900  MULE        CRITICAL  timeout calling payment API after 25059ms for run 3B35F8E2 corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2
+10:15:01.100  MULE        INFO      retry policy exhausted for dynamic payment provider call corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2
 -> handoff to FLUENTD
-10:15:02.000  FLUENTD     ERROR     forwarded Mule payment timeout to central sink with buffer pressure corrId=ABC-123 caseId=CASE-42 processId=PROC-900
-10:15:03.000  FLUENTD     INFO      flush completed after retry corrId=ABC-123 caseId=CASE-42 processId=PROC-900
+10:15:02.000  FLUENTD     ERROR     forwarded dynamic Mule payment timeout to central sink corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2
+10:15:03.000  FLUENTD     INFO      flush completed after retry corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2
 -> handoff to NODEMATRIX
-10:15:03.000  NODEMATRIX  ERROR     provider edge returned 504 to Mule client corrId=ABC-123 caseId=CASE-42 processId=PROC-900
-10:15:03.000  NODEMATRIX  INFO      connection closed after timeout response corrId=ABC-123 caseId=CASE-42 processId=PROC-900
+10:15:03.000  NODEMATRIX  ERROR     provider edge returned 504 to Mule client for run 3B35F8E2 corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2
+10:15:04.000  NODEMATRIX  INFO      connection closed after timeout response corrId=DYN-3B35F8E2 caseId=CASE-3B35 processId=PROC-F8E2

@@ -1,6 +1,6 @@
 # Project Explanation: LogCorrelator
 
-This document explains LogCorrelator for someone who is new to Python and wants to understand what happens behind the scenes.
+This document explains LogCorrelator code.
 
 LogCorrelator is an offline log-correlation proof of concept. It reads logs from different systems, converts them into one common shape, removes noise, connects related log records, builds a timeline, and produces a root cause analysis report.
 
