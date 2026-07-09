@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LogCorrelator</title>
+  <style>
+    :root { --ink:#17202a; --muted:#5f6f7a; --line:#cfd8dc; --panel:#f7f9fa; --accent:#0f766e; --warn:#b45309; --err:#b91c1c; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--ink); background:#ffffff; }
+    header { padding:18px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; align-items:center; }
+    h1 { margin:0; font-size:22px; letter-spacing:0; }
+    main { padding:20px 24px; display:grid; grid-template-columns: 340px minmax(0, 1fr); gap:22px; }
+    form { border:1px solid var(--line); border-radius:8px; padding:16px; background:var(--panel); align-self:start; }
+    label { display:block; font-size:13px; color:var(--muted); margin:0 0 6px; }
+    input, select, button { width:100%; font:inherit; border:1px solid var(--line); border-radius:6px; padding:9px 10px; background:white; color:var(--ink); }
+    .field { margin-bottom:13px; }
+    button { background:var(--accent); color:white; border-color:var(--accent); cursor:pointer; font-weight:700; }
+    button:disabled { opacity:.6; cursor:wait; }
+    section { margin-bottom:18px; }
+    h2 { font-size:16px; margin:0 0 8px; }
+    pre { margin:0; white-space:pre-wrap; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px; overflow:auto; }
+    .grid { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:14px; }
+    .item { border:1px solid var(--line); border-radius:8px; padding:12px; background:white; }
+    .item strong { display:block; margin-bottom:6px; }
+    ul { margin:8px 0 0 18px; padding:0; }
+    .error { color:var(--err); font-weight:700; }
+    @media (max-width: 800px) { main { grid-template-columns: 1fr; padding:16px; } header { padding:16px; } .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LogCorrelator</h1>
+    <span id="health">offline local</span>
+  </header>
+  <main>
+    <form id="investigationForm">
+      <div class="field">
+        <label for="date">Date</label>
+        <input id="date" name="date" type="date" value="2024-01-01">
+      </div>
+      <div class="field">
+        <label for="start">Start Time</label>
+        <input id="start" name="start" type="time" step="1" value="10:15:00" required>
+      </div>
+      <div class="field">
+        <label for="end">End Time</label>
+        <input id="end" name="end" type="time" step="1" value="10:16:00" required>
+      </div>
+      <div class="field">
+        <label for="llm">LLM Mode</label>
+        <select id="llm" name="llm">
+          <option value="offline">offline</option>
+          <option value="http">http</option>
+        </select>
+      </div>
+      <button id="runButton" type="submit">Investigate</button>
+    </form>
+    <div id="results">
+      <section><h2>Timeline</h2><pre id="timeline">Run an investigation to load results.</pre></section>
+      <div class="grid">
+        <section class="item"><strong>Root Cause</strong><div id="rootCause"></div></section>
+        <section class="item"><strong>Confidence</strong><div id="confidence"></div></section>
+      </div>
+      <section><h2>Evidence</h2><ul id="evidence"></ul></section>
+      <section><h2>Missing Data</h2><ul id="missing"></ul></section>
+      <section><h2>Alternative Hypotheses</h2><ul id="alternatives"></ul></section>
+      <section><h2>Recommended Actions</h2><ul id="actions"></ul></section>
+      <section><h2>Correlation Links</h2><ul id="links"></ul></section>
+    </div>
+  </main>
+  <script>
+    const form = document.getElementById('investigationForm');
+    const button = document.getElementById('runButton');
+    const timeline = document.getElementById('timeline');
+    const rootCause = document.getElementById('rootCause');
+    const confidence = document.getElementById('confidence');
+    const lists = {
+      evidence: document.getElementById('evidence'),
+      missing: document.getElementById('missing'),
+      alternatives: document.getElementById('alternatives'),
+      actions: document.getElementById('actions'),
+      links: document.getElementById('links')
+    };
+
+    function fillList(node, values) {
+      node.innerHTML = '';
+      (values || []).forEach(value => {
+        const li = document.createElement('li');
+        li.textContent = value;
+        node.appendChild(li);
+      });
+    }
+
+    function formatTimeline(steps) {
+      return (steps || []).map(step => {
+        const time = step.timestamp.substring(11, 23);
+        return `${time}  ${step.source_system.toUpperCase().padEnd(11)} ${step.severity.padEnd(9)} ${step.short_message}`;
+      }).join('\n');
+    }
+
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      button.disabled = true;
+      button.textContent = 'Investigating';
+      try {
+        const payload = Object.fromEntries(new FormData(form).entries());
+        const response = await fetch('/api/investigate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || 'investigation failed');
+        const report = data.rca_report;
+        timeline.textContent = formatTimeline(data.timeline.steps);
+        rootCause.textContent = report.root_cause;
+        confidence.textContent = Number(report.confidence).toFixed(2);
+        fillList(lists.evidence, report.evidence);
+        fillList(lists.missing, report.missing_data);
+        fillList(lists.alternatives, report.alternatives);
+        fillList(lists.actions, report.recommended_actions);
+        fillList(lists.links, (data.evidence_links || []).map(link => `${link.reason} (weight ${link.weight})`));
+      } catch (error) {
+        timeline.innerHTML = '';
+        const span = document.createElement('span');
+        span.className = 'error';
+        span.textContent = error.message;
+        timeline.appendChild(span);
+      } finally {
+        button.disabled = false;
+        button.textContent = 'Investigate';
+      }
+    });
+  </script>
+</body>
+</html>

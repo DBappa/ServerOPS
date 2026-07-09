@@ -1,0 +1,5 @@
+2024-01-01T10:14:55.000|INFO|host=pega01 server=pega-srv-1 thread=PegaRULES-1 case=CASE-OLD process=PROC-100 corr=OLD-001 service=CaseRouting api=routeCase message="outside window health poll"
+2024-01-01T10:15:00.480|ERROR|host=pega01 server=pega-srv-1 thread=PegaRULES-11 case=CASE-42 process=PROC-900 corr=ABC-123 service=CaseRouting api=routeCase error=PEGA-ROUTE-7 exception=RuleExecutionException tags=case,routing message="case routing exception after Appian handoff"
+2024-01-01T10:15:00.700|INFO|host=pega01 server=pega-srv-1 thread=PegaRULES-11 case=CASE-42 process=PROC-900 corr=ABC-123 service=CaseRouting api=routeCase tags=case message="handoff payload sent to Mule"
+2024-01-01T10:15:22.000|TRACE|host=pega01 server=pega-srv-1 thread=PegaRULES-12 case=CASE-77 process=PROC-777 corr=GAP-777 service=CaseRouting api=routeCase message="gap transaction trace details"
+2024-01-01T10:15:55.000|INFO|host=pega01 server=pega-srv-1 thread=PegaRULES-13 case=CASE-NOISE process=PROC-NOISE corr=NOISE-2 service=CustomerLookup api=getProfile message="far informational noise"

@@ -1,0 +1,4 @@
+01/Jan/2024:10:15:03 node-a ERROR server=nodepool-1 thread=node-http-15 case=CASE-42 process=PROC-900 corr=ABC-123 service=PaymentProvider api=/payments/charge code=HTTP-504 exception=GatewayTimeout tags=edge,payment msg="provider edge returned 504 to Mule client"
+01/Jan/2024:10:15:03 node-a INFO server=nodepool-1 thread=node-http-15 case=CASE-42 process=PROC-900 corr=ABC-123 service=PaymentProvider api=/payments/charge tags=edge msg="connection closed after timeout response"
+01/Jan/2024:10:15:23 node-b ERROR server=nodepool-2 thread=node-http-22 case=CASE-77 process=PROC-777 corr=GAP-777 service=InventoryProvider api=/inventory/reserve code=HTTP-409 exception=ConflictException tags=edge,inventory msg="inventory conflict reached provider without Appian to Pega sequence"
+01/Jan/2024:10:15:56 node-c INFO server=nodepool-3 thread=node-http-99 case=CASE-NOISE process=PROC-NOISE corr=NOISE-5 service=CatalogProvider api=/catalog/search tags=edge msg="far info noise"

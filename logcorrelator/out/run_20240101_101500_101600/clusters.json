@@ -1,0 +1,1467 @@
+[
+  {
+    "anomalies": [],
+    "cluster_id": "eecb62499d09",
+    "confidence": 0.99,
+    "correlation_summary": "10 record(s) across appian, fluentd, mule, nodematrix, pega linked by 180 evidence item(s); max severity CRITICAL",
+    "evidence_links": [
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "2b99d502114db3e4",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "2b99d502114db3e4",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "2b99d502114db3e4",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "51a376ebccb324c0",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "51a376ebccb324c0",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "51a376ebccb324c0",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "235ce2e57f1dc92a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "2b99d502114db3e4",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "2b99d502114db3e4",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "2b99d502114db3e4",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "51a376ebccb324c0",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "51a376ebccb324c0",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "51a376ebccb324c0",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 70
+      },
+      {
+        "evidence_type": "attribute_temporal",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared service=PaymentProvider, api=/payments/charge, host=node-a, server=nodepool-1 within 10s",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 105
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "27ff8cd4bc73068a",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "235ce2e57f1dc92a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "51a376ebccb324c0",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "51a376ebccb324c0",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "51a376ebccb324c0",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "2b99d502114db3e4",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "235ce2e57f1dc92a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "2b99d502114db3e4",
+        "weight": 10
+      },
+      {
+        "evidence_type": "attribute_temporal",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared service=OrderEntry, api=submitOrder, host=app01, server=appian-1 within 10s",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 105
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "703e8e470e3faafa",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "51a376ebccb324c0",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "235ce2e57f1dc92a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "2b99d502114db3e4",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "703e8e470e3faafa",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "7a49a9ac9abce44d",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "235ce2e57f1dc92a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "83837d7fe487615c",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "attribute_temporal",
+        "left_record_id": "a2115f36b1752abe",
+        "reason": "shared service=log-forwarder, api=forward-payment-error, host=fluent01, server=fluentd-forwarder-a within 10s",
+        "right_record_id": "235ce2e57f1dc92a",
+        "weight": 105
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "a2115f36b1752abe",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "a2115f36b1752abe",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "a2115f36b1752abe",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "a2115f36b1752abe",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "a2115f36b1752abe",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "e0e48154417cbdd5",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "a2115f36b1752abe",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "a2115f36b1752abe",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "a2115f36b1752abe",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "235ce2e57f1dc92a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "attribute_temporal",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "shared service=CaseRouting, api=routeCase, host=pega01, server=pega-srv-1 within 10s",
+        "right_record_id": "2b99d502114db3e4",
+        "weight": 105
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "shared case_id=CASE-42",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "shared correlation_id=ABC-123",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "shared process_id=PROC-900",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "e0e48154417cbdd5",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "efd257745eedb3fe",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "efd257745eedb3fe",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "235ce2e57f1dc92a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "efd257745eedb3fe",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "27ff8cd4bc73068a",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "efd257745eedb3fe",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "7a49a9ac9abce44d",
+        "weight": 10
+      },
+      {
+        "evidence_type": "attribute_temporal",
+        "left_record_id": "efd257745eedb3fe",
+        "reason": "shared service=PaymentGateway, api=chargeCard, host=mule01, server=mule-a within 10s",
+        "right_record_id": "83837d7fe487615c",
+        "weight": 105
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "efd257745eedb3fe",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "a2115f36b1752abe",
+        "weight": 10
+      }
+    ],
+    "record_ids": [
+      "235ce2e57f1dc92a",
+      "27ff8cd4bc73068a",
+      "2b99d502114db3e4",
+      "51a376ebccb324c0",
+      "703e8e470e3faafa",
+      "7a49a9ac9abce44d",
+      "83837d7fe487615c",
+      "a2115f36b1752abe",
+      "e0e48154417cbdd5",
+      "efd257745eedb3fe"
+    ]
+  },
+  {
+    "anomalies": [
+      "missing topology hop(s): pega",
+      "out-of-order topology sequence: appian -> mule -> nodematrix -> fluentd"
+    ],
+    "cluster_id": "7be339206cde",
+    "confidence": 0.99,
+    "correlation_summary": "4 record(s) across appian, fluentd, mule, nodematrix linked by 24 evidence item(s); max severity ERROR",
+    "evidence_links": [
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "677ede022d04bde0",
+        "reason": "shared case_id=CASE-77",
+        "right_record_id": "85ad954e35c0daf6",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "677ede022d04bde0",
+        "reason": "shared correlation_id=GAP-777",
+        "right_record_id": "85ad954e35c0daf6",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "677ede022d04bde0",
+        "reason": "shared process_id=PROC-777",
+        "right_record_id": "85ad954e35c0daf6",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "677ede022d04bde0",
+        "reason": "shared case_id=CASE-77",
+        "right_record_id": "d29a38edfb070cfb",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "677ede022d04bde0",
+        "reason": "shared correlation_id=GAP-777",
+        "right_record_id": "d29a38edfb070cfb",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "677ede022d04bde0",
+        "reason": "shared process_id=PROC-777",
+        "right_record_id": "d29a38edfb070cfb",
+        "weight": 70
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "677ede022d04bde0",
+        "reason": "shared case_id=CASE-77",
+        "right_record_id": "db83a07edaa8a985",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "677ede022d04bde0",
+        "reason": "shared correlation_id=GAP-777",
+        "right_record_id": "db83a07edaa8a985",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "677ede022d04bde0",
+        "reason": "shared process_id=PROC-777",
+        "right_record_id": "db83a07edaa8a985",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "85ad954e35c0daf6",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "677ede022d04bde0",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "85ad954e35c0daf6",
+        "reason": "shared case_id=CASE-77",
+        "right_record_id": "d29a38edfb070cfb",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "85ad954e35c0daf6",
+        "reason": "shared correlation_id=GAP-777",
+        "right_record_id": "d29a38edfb070cfb",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "85ad954e35c0daf6",
+        "reason": "shared process_id=PROC-777",
+        "right_record_id": "d29a38edfb070cfb",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "85ad954e35c0daf6",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "d29a38edfb070cfb",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "85ad954e35c0daf6",
+        "reason": "shared case_id=CASE-77",
+        "right_record_id": "db83a07edaa8a985",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "85ad954e35c0daf6",
+        "reason": "shared correlation_id=GAP-777",
+        "right_record_id": "db83a07edaa8a985",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "85ad954e35c0daf6",
+        "reason": "shared process_id=PROC-777",
+        "right_record_id": "db83a07edaa8a985",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "d29a38edfb070cfb",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "677ede022d04bde0",
+        "weight": 10
+      },
+      {
+        "evidence_type": "case_id",
+        "left_record_id": "d29a38edfb070cfb",
+        "reason": "shared case_id=CASE-77",
+        "right_record_id": "db83a07edaa8a985",
+        "weight": 80
+      },
+      {
+        "evidence_type": "correlation_id",
+        "left_record_id": "d29a38edfb070cfb",
+        "reason": "shared correlation_id=GAP-777",
+        "right_record_id": "db83a07edaa8a985",
+        "weight": 100
+      },
+      {
+        "evidence_type": "process_id",
+        "left_record_id": "d29a38edfb070cfb",
+        "reason": "shared process_id=PROC-777",
+        "right_record_id": "db83a07edaa8a985",
+        "weight": 70
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "db83a07edaa8a985",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "677ede022d04bde0",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "db83a07edaa8a985",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "85ad954e35c0daf6",
+        "weight": 10
+      },
+      {
+        "evidence_type": "temporal_support",
+        "left_record_id": "db83a07edaa8a985",
+        "reason": "records already linked by stronger evidence and occur within 10s",
+        "right_record_id": "d29a38edfb070cfb",
+        "weight": 10
+      }
+    ],
+    "record_ids": [
+      "677ede022d04bde0",
+      "85ad954e35c0daf6",
+      "d29a38edfb070cfb",
+      "db83a07edaa8a985"
+    ]
+  }
+]

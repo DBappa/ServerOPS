@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "name": "appian",
+      "parser_id": "appian",
+      "path": "samples/appian/app.log",
+      "timestamp_format": "%Y-%m-%d %H:%M:%S.%f"
+    },
+    {
+      "name": "pega",
+      "parser_id": "pega",
+      "path": "samples/pega/pega.log",
+      "timestamp_format": "%Y-%m-%dT%H:%M:%S.%f"
+    },
+    {
+      "name": "mule",
+      "parser_id": "mule",
+      "path": "samples/mule/mule.log",
+      "timestamp_format": "%Y-%m-%d %H:%M:%S,%f"
+    },
+    {
+      "name": "fluentd",
+      "parser_id": "fluentd",
+      "path": "samples/fluentd/fluentd.log",
+      "timestamp_format": "%Y-%m-%dT%H:%M:%S"
+    },
+    {
+      "name": "nodematrix",
+      "parser_id": "nodematrix",
+      "path": "samples/nodematrix/nodematrix.log",
+      "timestamp_format": "%d/%b/%Y:%H:%M:%S"
+    }
+  ]
+}

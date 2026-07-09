@@ -1,0 +1,7 @@
+2024-01-01 10:14:40.000 INFO [server=appian-1 host=app01 thread=Appian-Exec-1] caseId=CASE-OLD processId=PROC-100 corrId=OLD-001 service=OrderEntry api=submitOrder msg="outside window startup completed"
+2024-01-01 10:15:00.010 DEBUG [server=appian-1 host=app01 thread=Appian-Exec-6] caseId=CASE-42 processId=PROC-900 corrId=ABC-123 service=OrderEntry api=submitOrder msg="binding request variables"
+2024-01-01 10:15:00.114 ERROR [server=appian-1 host=app01 thread=Appian-Exec-7] caseId=CASE-42 processId=PROC-900 corrId=ABC-123 service=OrderEntry api=submitOrder errorCode=APP-502 exception=ProcessSubmitException tags=ui,order msg="submitOrder failed after downstream error"
+2024-01-01 10:15:00.200 INFO [server=appian-1 host=app01 thread=Appian-Exec-7] caseId=CASE-42 processId=PROC-900 corrId=ABC-123 service=OrderEntry api=submitOrder msg="marked case for retry notification"
+2024-01-01 10:15:20.000 WARNING [server=appian-1 host=app01 thread=Appian-Exec-8] caseId=CASE-77 processId=PROC-777 corrId=GAP-777 service=OrderEntry api=submitOrder errorCode=APP-WARN tags=order msg="user saw slow response without downstream confirmation"
+2024-01-01 10:15:50.000 INFO [server=appian-1 host=app01 thread=Appian-Exec-9] caseId=CASE-NOISE processId=PROC-NOISE corrId=NOISE-1 service=Search api=findOrders msg="periodic cache refresh finished"
+2024-01-01 10:16:30.000 ERROR [server=appian-1 host=app01 thread=Appian-Exec-10] caseId=CASE-LATE processId=PROC-LATE corrId=LATE-1 service=OrderEntry api=submitOrder errorCode=APP-LATE msg="outside investigation window"

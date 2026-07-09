@@ -1,0 +1,22 @@
+{
+  "severity": {
+    "drop": ["TRACE", "DEBUG"],
+    "keep": ["WARNING", "ERROR", "CRITICAL", "FATAL"],
+    "info_context_window_seconds": 5
+  },
+  "correlation": {
+    "temporal_window_seconds": 10,
+    "topology": ["appian", "pega", "mule", "fluentd", "nodematrix"]
+  },
+  "packager": {
+    "max_excerpt_lines": 40
+  },
+  "llm": {
+    "mode": "http",
+    "endpoint_url": "https://api.openai.com/v1/chat/completions",
+    "model": "gpt-4o-mini",
+    "api_style": "openai",
+    "api_key_env": "LLM_API_KEY",
+    "timeout_seconds": 30
+  }
+}
